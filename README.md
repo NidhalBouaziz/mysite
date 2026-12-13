@@ -3,7 +3,7 @@
 A fast, dependency-free personal portfolio (static HTML/CSS/JS) for Nidhal Bouaziz —
 IT support technician, web & mobile developer, and Cisco-certified Ethical Hacker.
 
-**Live:** https://nidhalbouaziz.github.io/mysite/
+**Live:** https://bouaziznidhal.me/
 
 ## Design
 

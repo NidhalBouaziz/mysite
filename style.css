@@ -1405,3 +1405,157 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
   .reveal { opacity: 1 !important; transform: none !important; }
   .constellation { display: none; }
 }
+
+/* =====================================================================
+   TunisPOS spotlight: the one project with its own brand colours
+   (navy + Tunisian red) and a thermal-receipt card.
+   ===================================================================== */
+.tpos {
+  --tp-red: #e21b2d;
+  --tp-navy: #102a43;
+  --tp-paper: #fbfaf6;
+  --tp-ink: #1c2533;
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(1.4rem, 3.5vw, 3rem);
+  align-items: center;
+  padding: clamp(1.3rem, 3.4vw, 2.6rem);
+  margin-bottom: 1.6rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(226, 27, 45, 0.28);
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgba(226, 27, 45, 0.16), transparent 60%),
+    linear-gradient(160deg, #0f2238 0%, #0a1424 100%);
+  color: #eaf0ff;
+  overflow: hidden;
+  isolation: isolate;
+}
+:root[data-theme="light"] .tpos { box-shadow: 0 24px 60px rgba(16, 42, 67, 0.22); }
+.tpos h2, .tpos h3 { color: #fff; }
+.tpos p { color: #c3cde0; }
+
+.tpos-brand { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1rem; }
+.tpos-brand img { width: 44px; height: 44px; border-radius: 12px; box-shadow: 0 0 0 1px rgba(255,255,255,0.12); }
+.tpos-brand span { font-size: 0.82rem; color: #9fb0cc; line-height: 1.3; }
+.tpos-brand strong { display: block; font-family: var(--font-display); font-size: 1.05rem; color: #fff; }
+
+.tpos-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3.6vw, 2.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.9rem;
+  text-wrap: balance;
+}
+.tpos-title .mill { color: #ff4d5e; font-variant-numeric: tabular-nums; }
+.tpos-lead { font-size: 1rem; max-width: 52ch; margin-bottom: 1.2rem; }
+
+.tpos-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; margin-bottom: 1.4rem; }
+.tpos-facts div {
+  padding: 0.75rem 0.8rem; border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.tpos-facts b { display: block; font-family: var(--font-display); font-size: 1.15rem; color: #fff; }
+.tpos-facts small { font-size: 0.76rem; color: #9fb0cc; line-height: 1.35; display: block; }
+
+.tpos-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.tpos-cta .btn { padding: 0.8rem 1.2rem; }
+.tpos .btn-tpos {
+  background: var(--tp-red); color: #fff;
+  box-shadow: 0 12px 32px rgba(226, 27, 45, 0.38);
+}
+.tpos .btn-tpos:hover, .tpos .btn-tpos:focus-visible {
+  transform: translateY(-3px); background: #f0283a;
+  box-shadow: 0 16px 40px rgba(226, 27, 45, 0.5); outline: none;
+}
+.tpos .btn-tpos-ghost { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.28); }
+.tpos .btn-tpos-ghost:hover, .tpos .btn-tpos-ghost:focus-visible { border-color: #fff; transform: translateY(-3px); outline: none; }
+.tpos .btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+/* Visual: screen + receipt */
+.tpos-visual { position: relative; padding-bottom: 2.2rem; }
+.tpos-screen {
+  display: block;
+  border-radius: 14px;
+  padding: 8px;
+  background: #05090f;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transform: perspective(1400px) rotateY(-7deg) rotateX(2deg);
+  transform-origin: left center;
+  transition: transform 0.5s ease;
+}
+.tpos:hover .tpos-screen { transform: perspective(1400px) rotateY(-3deg) rotateX(1deg); }
+.tpos-screen img { display: block; width: 100%; height: auto; border-radius: 8px; aspect-ratio: 1366 / 768; object-fit: cover; }
+
+.tpos-receipt {
+  position: absolute;
+  right: -0.6rem; bottom: -0.4rem;
+  width: min(13.5rem, 50%);
+  padding: 1rem 1rem 1.3rem;
+  background: var(--tp-paper);
+  color: var(--tp-ink);
+  font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  line-height: 1.55;
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.45);
+  transform: rotate(3deg);
+  /* torn bottom edge */
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - 8px) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 12px 8px repeat-x;
+          mask: linear-gradient(#000 0 0) top / 100% calc(100% - 8px) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 12px 8px repeat-x;
+}
+.tpos-receipt .r-head { text-align: center; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.04em; }
+.tpos-receipt .r-sub { text-align: center; color: #5b6576; margin-bottom: 0.45rem; }
+.tpos-receipt hr { border: 0; border-top: 1px dashed #9aa3b2; margin: 0.4rem 0; }
+.tpos-receipt ul { list-style: none; padding: 0; margin: 0; }
+.tpos-receipt li { display: flex; justify-content: space-between; gap: 0.6rem; }
+.tpos-receipt li span:last-child { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tpos-receipt .r-total { display: flex; justify-content: space-between; font-weight: 700; font-size: 0.82rem; }
+.tpos-receipt .r-foot { text-align: center; color: #5b6576; margin-top: 0.4rem; }
+
+/* Case study */
+.tpos-case { display: grid; gap: 1.4rem; }
+.tpos-case-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.tpos-panel {
+  background: var(--surface-2); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg); padding: clamp(1.1rem, 2.6vw, 1.6rem);
+}
+.tpos-panel h3 { margin-bottom: 0.6rem; }
+.tpos-panel p + p { margin-top: 0.7rem; }
+.tpos-panel ul.tpos-list { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.45rem; color: var(--text-soft); font-size: 0.94rem; }
+.tpos-panel ul.tpos-list b { color: var(--heading); }
+
+.tpos-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.tpos-gallery figure { margin: 0; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--glass-border); background: var(--surface-2); }
+.tpos-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 1366 / 768; object-fit: cover; object-position: top; }
+.tpos-gallery figcaption { padding: 0.7rem 0.95rem; font-size: 0.86rem; color: var(--text-soft); }
+.tpos-gallery figcaption b { color: var(--heading); }
+
+.tpos-skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.tpos-skills .tpos-panel h3 { font-size: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+.tpos-skills .tpos-panel h3::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: #e21b2d; flex-shrink: 0; }
+.tpos-skills .pt-stack { margin: 0.2rem 0 0.7rem; }
+.tpos-skills p { font-size: 0.88rem; }
+
+.tpos-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+@media (max-width: 980px) {
+  .tpos { grid-template-columns: minmax(0, 1fr); }
+  .tpos-visual { max-width: 640px; }
+  .tpos-case-intro { grid-template-columns: 1fr; }
+  .tpos-skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .tpos-facts { grid-template-columns: 1fr; gap: 0.4rem; }
+  .tpos-facts div { display: flex; align-items: baseline; gap: 0.7rem; padding: 0.55rem 0.75rem; }
+  .tpos-facts b { font-size: 1rem; flex: 0 0 5.6rem; }
+  .tpos { padding: 1.15rem; }
+  .tpos-receipt { position: relative; right: auto; width: 100%; max-width: 17rem; margin: -1.2rem auto 0; transform: rotate(1.5deg); }
+  .tpos-visual { padding-bottom: 0; }
+  .tpos-screen { transform: none; }
+  .tpos-gallery, .tpos-skills { grid-template-columns: 1fr; }
+  .tpos-cta .btn { flex: 1 1 100%; white-space: normal; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .tpos-screen, .tpos:hover .tpos-screen { transform: none; } }

@@ -10,14 +10,14 @@
   <meta name="keywords" content="Nidhal Bouaziz, portfolio, développeur, Flutter, Next.js, cybersécurité, Ethical Hacker, support informatique, Sfax, Tunisie" />
   <meta name="author" content="Nidhal Bouaziz" />
   <meta name="robots" content="index,follow" />
-  <link rel="canonical" href="https://nidhalbouaziz.github.io/mysite/index.html" />
+  <link rel="canonical" href="https://bouaziznidhal.me/index.html" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nidhal Bouaziz — Développeur & Ethical Hacker" />
   <meta property="og:description" content="Technicien support informatique, développeur web/mobile et Ethical Hacker certifié Cisco. Découvrez mes projets, compétences et certifications." />
-  <meta property="og:url" content="https://nidhalbouaziz.github.io/mysite/index.html" />
-  <meta property="og:image" content="https://nidhalbouaziz.github.io/mysite/me.jpg" />
-  <meta name="twitter:image" content="https://nidhalbouaziz.github.io/mysite/me.jpg" />
+  <meta property="og:url" content="https://bouaziznidhal.me/index.html" />
+  <meta property="og:image" content="https://bouaziznidhal.me/me.jpg" />
+  <meta name="twitter:image" content="https://bouaziznidhal.me/me.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Nidhal Bouaziz — Portfolio" />
   <meta name="twitter:description" content="Développeur web/mobile & Ethical Hacker. Découvrez mes projets, compétences et certifications." />
@@ -32,8 +32,8 @@
     "@type": "Person",
     "name": "Nidhal Bouaziz",
     "jobTitle": "Technicien support informatique & Développeur web/mobile",
-    "url": "https://nidhalbouaziz.github.io/mysite/index.html",
-    "image": "https://nidhalbouaziz.github.io/mysite/me.jpg",
+    "url": "https://bouaziznidhal.me/index.html",
+    "image": "https://bouaziznidhal.me/me.jpg",
     "email": "mailto:bouaziz.nidhal99@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Sfax", "addressCountry": "TN" },
     "knowsLanguage": ["ar", "fr", "en", "ja"],
@@ -182,9 +182,51 @@
         <h2>Projets à la une</h2>
         <p>Un aperçu de mes réalisations récentes en développement mobile, web et full-stack.</p>
       </div>
+      <!-- TUNISPOS SPOTLIGHT -->
+      <article class="tpos reveal" aria-labelledby="tpos-title-home">
+        <div class="tpos-copy">
+          <div class="tpos-brand">
+            <img src="projects/tunispos/icon.svg" alt="" width="44" height="44" />
+            <span><strong>TunisPOS</strong>Produit fondateur · en vente</span>
+          </div>
+          <h2 class="tpos-title" id="tpos-title-home">La caisse qui compte en <span class="mill">millimes</span>.</h2>
+          <p class="tpos-lead">Logiciel de caisse fait en Tunisie pour les cafés, les restaurants et les épiceries : plan de tables, ticket cuisine, code-barres et stock. Il tourne sans internet, en français et en arabe, et il est vendu avec le matériel.</p>
+          <div class="tpos-facts">
+            <div><b>3</b><small>métiers&nbsp;: café, restaurant, épicerie</small></div>
+            <div><b>FR · AR · EN</b><small>interface, arabe en RTL</small></div>
+            <div><b>0,000 DT</b><small>dinar à 3 décimales, du ticket au rapport</small></div>
+          </div>
+          <div class="tpos-cta">
+            <a class="btn btn-tpos" href="https://tunispos.vercel.app" target="_blank" rel="noopener">Voir le site TunisPOS
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a class="btn btn-tpos-ghost" href="projets.html#tunispos">Comment je l'ai construit</a>
+          </div>
+        </div>
+        <div class="tpos-visual">
+          <a class="tpos-screen" href="https://tunispos.vercel.app" target="_blank" rel="noopener" aria-label="Ouvrir le site TunisPOS">
+            <img src="projects/tunispos/cafe-caisse.png" width="1366" height="768" alt="Écran de caisse TunisPOS pour un café : express, capucin, citronnade, prix en TND à trois décimales" loading="lazy" />
+          </a>
+          <div class="tpos-receipt" aria-label="Ticket récapitulatif du projet">
+            <div class="r-head">TUNISPOS</div>
+            <div class="r-sub">Ticket n° 0001 · Sfax</div>
+            <hr>
+            <ul>
+              <li><span>Modules métier</span><span>×3</span></li>
+              <li><span>Langues</span><span>×3</span></li>
+              <li><span>Articles catalogue</span><span>2 934</span></li>
+              <li><span>Plats tunisiens</span><span>39</span></li>
+              <li><span>Copies de sauvegarde</span><span>14</span></li>
+              <li><span>Internet requis</span><span>NON</span></li>
+            </ul>
+            <hr>
+            <div class="r-total"><span>TOTAL</span><span>Prêt à vendre</span></div>
+            <div class="r-foot">Smart Retail. Tunisian Touch.</div>
+          </div>
+        </div>
+      </article>
+
       <div class="projects-grid">
         <article class="project-tile reveal">
-          <span class="pt-badge flagship">Flagship</span>
           <div class="pt-cover" style="--c1:#0ea5e9;--c2:#6366f1;">
             <span class="pt-cover-tag">Mobile</span>
             <span class="pt-cover-glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>

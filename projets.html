@@ -6,15 +6,15 @@
   <script>(function(){document.documentElement.classList.add('js-enabled');try{var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <meta name="description" content="Projets de Nidhal Bouaziz — applications mobiles Flutter (FieldPilot, HeartBeat, WonderTech Scan), plateformes full-stack (StayPilot, WonderTech Intervention), sites Next.js et design." />
-  <link rel="canonical" href="https://nidhalbouaziz.github.io/mysite/projets.html" />
+  <meta name="description" content="Projets de Nidhal Bouaziz — TunisPOS, logiciel de caisse pour cafés, restaurants et épiceries en Tunisie, applications mobiles Flutter (FieldPilot, HeartBeat, WonderTech Scan), plateformes full-stack (StayPilot, WonderTech Intervention), sites Next.js et design." />
+  <link rel="canonical" href="https://bouaziznidhal.me/projets.html" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Projets — Nidhal Bouaziz" />
-  <meta property="og:description" content="15+ projets : applications mobiles, plateformes full-stack, sites web et design." />
-  <meta property="og:url" content="https://nidhalbouaziz.github.io/mysite/projets.html" />
-  <meta property="og:image" content="https://nidhalbouaziz.github.io/mysite/homeS.jpg" />
-  <meta name="twitter:image" content="https://nidhalbouaziz.github.io/mysite/homeS.jpg" />
+  <meta property="og:description" content="TunisPOS et 15+ projets : logiciel de caisse, applications mobiles, plateformes full-stack, sites web et design." />
+  <meta property="og:url" content="https://bouaziznidhal.me/projets.html" />
+  <meta property="og:image" content="https://bouaziznidhal.me/homeS.jpg" />
+  <meta name="twitter:image" content="https://bouaziznidhal.me/homeS.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#060915" />
   <link rel="manifest" href="manifest.json">
@@ -69,6 +69,49 @@
         <p>Des applications mobiles Flutter aux plateformes full-stack et sites Next.js — une sélection de mes projets réels, du prototype à la production.</p>
       </div>
 
+      <!-- TUNISPOS SPOTLIGHT -->
+      <article class="tpos reveal" aria-labelledby="tpos-title-projets">
+        <div class="tpos-copy">
+          <div class="tpos-brand">
+            <img src="projects/tunispos/icon.svg" alt="" width="44" height="44" />
+            <span><strong>TunisPOS</strong>Produit fondateur · en vente</span>
+          </div>
+          <h2 class="tpos-title" id="tpos-title-projets">La caisse qui compte en <span class="mill">millimes</span>.</h2>
+          <p class="tpos-lead">Logiciel de caisse fait en Tunisie pour les cafés, les restaurants et les épiceries : plan de tables, ticket cuisine, code-barres et stock. Il tourne sans internet, en français et en arabe, et il est vendu avec le matériel.</p>
+          <div class="tpos-facts">
+            <div><b>3</b><small>métiers&nbsp;: café, restaurant, épicerie</small></div>
+            <div><b>FR · AR · EN</b><small>interface, arabe en RTL</small></div>
+            <div><b>0,000 DT</b><small>dinar à 3 décimales, du ticket au rapport</small></div>
+          </div>
+          <div class="tpos-cta">
+            <a class="btn btn-tpos" href="https://tunispos.vercel.app" target="_blank" rel="noopener">Voir le site TunisPOS
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a class="btn btn-tpos-ghost" href="#tunispos">Comment je l'ai construit</a>
+          </div>
+        </div>
+        <div class="tpos-visual">
+          <a class="tpos-screen" href="https://tunispos.vercel.app" target="_blank" rel="noopener" aria-label="Ouvrir le site TunisPOS">
+            <img src="projects/tunispos/cafe-caisse.png" width="1366" height="768" alt="Écran de caisse TunisPOS pour un café : express, capucin, citronnade, prix en TND à trois décimales" loading="lazy" />
+          </a>
+          <div class="tpos-receipt" aria-label="Ticket récapitulatif du projet">
+            <div class="r-head">TUNISPOS</div>
+            <div class="r-sub">Ticket n° 0001 · Sfax</div>
+            <hr>
+            <ul>
+              <li><span>Modules métier</span><span>×3</span></li>
+              <li><span>Langues</span><span>×3</span></li>
+              <li><span>Articles catalogue</span><span>2 934</span></li>
+              <li><span>Plats tunisiens</span><span>39</span></li>
+              <li><span>Copies de sauvegarde</span><span>14</span></li>
+              <li><span>Internet requis</span><span>NON</span></li>
+            </ul>
+            <hr>
+            <div class="r-total"><span>TOTAL</span><span>Prêt à vendre</span></div>
+            <div class="r-foot">Smart Retail. Tunisian Touch.</div>
+          </div>
+        </div>
+      </article>
+
       <div class="project-filters reveal" role="group" aria-label="Filtrer les projets">
         <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous</button>
         <button class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
@@ -77,6 +120,23 @@
       </div>
 
       <div class="projects-grid">
+        <!-- TunisPOS -->
+        <article class="project-tile reveal" data-cat="web fullstack">
+          <span class="pt-badge live">En vente</span>
+          <div class="pt-cover" style="--c1:#102a43;--c2:#e21b2d;">
+            <span class="pt-cover-tag">Produit</span>
+            <img class="pt-cover-img" src="projects/tunispos/cafe-caisse.png" alt="Écran de caisse TunisPOS" loading="lazy" />
+          </div>
+          <h3>TunisPOS</h3>
+          <span class="pt-tag-role">Logiciel de caisse · Laravel + Vue</span>
+          <p>Caisse hors ligne pour cafés, restaurants et épiceries tunisiens : millimes, arabe, tickets cuisine, code-barres et stock. Vendue avec le matériel.</p>
+          <div class="pt-stack"><span class="chip">Laravel 12</span><span class="chip">Vue 3</span><span class="chip">Tailwind v4</span><span class="chip">Playwright</span></div>
+          <div class="pt-links"><a class="pt-link" href="#tunispos">Étude de cas
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            <a class="pt-link" href="https://tunispos.vercel.app" target="_blank" rel="noopener">Visiter le site
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
+        </article>
+
         <!-- WonderTech Scan -->
         <article class="project-tile reveal" data-cat="mobile">
           <span class="pt-badge flagship">Flagship</span>
@@ -226,6 +286,97 @@
           <p>Projet Flutter multiplateforme en cours de conception — une expérience ludique et interactive pensée mobile-first.</p>
           <div class="pt-stack"><span class="chip">Flutter</span><span class="chip">Dart</span></div>
         </article>
+      </div>
+    </section>
+
+    <!-- TUNISPOS CASE STUDY -->
+    <section class="projects-section" id="tunispos" style="margin-top:var(--space-section);">
+      <div class="section-head reveal">
+        <span class="eyebrow">Étude de cas</span>
+        <h2>TunisPOS en détail</h2>
+        <p>De l'idée au produit vendu : un logiciel de caisse pensé pour le commerce tunisien, son installateur Windows et son site de vente.</p>
+      </div>
+      <div class="tpos-case">
+        <div class="tpos-case-intro">
+          <div class="tpos-panel reveal">
+            <h3>Le problème</h3>
+            <p>Les cafés, restaurants et épiceries en Tunisie travaillent avec des caisses étrangères mal adaptées : prix arrondis au lieu des millimes, interface sans arabe, et une caisse qui se bloque à chaque coupure d'internet.</p>
+            <p>TunisPOS répond à ces trois points. Il s'installe sur un PC Windows, fonctionne entièrement hors ligne, garde les trois décimales du dinar du ticket jusqu'au rapport, et chaque écran passe du français à l'arabe.</p>
+          </div>
+          <div class="tpos-panel reveal">
+            <h3>Ce que j'ai livré</h3>
+            <ul class="tpos-list">
+              <li><b>Café</b> : plan de tables, serveurs, ticket bar sans prix, addition partagée, ventes par serveur.</li>
+              <li><b>Restaurant</b> : tickets cuisine et bar envoyés à des imprimantes séparées, carte tunisienne de 39 plats.</li>
+              <li><b>Épicerie</b> : code-barres, vente au poids, import Excel/CSV avec test à blanc, étiquettes EAN-13, inventaire et alertes de péremption.</li>
+              <li><b>Sécurité</b> : rôles caissier, gérant et propriétaire, journal des actions avec auteur et heure.</li>
+              <li><b>Fiabilité</b> : sauvegarde automatique sur clé USB (14 copies) et détection des imprimantes sur le réseau.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tpos-gallery">
+          <figure class="reveal">
+            <img src="projects/tunispos/tables.png" width="1366" height="768" alt="Plan de tables d'un café dans TunisPOS" loading="lazy" />
+            <figcaption><b>Plan de tables</b> : le serveur ouvre une table et envoie la commande au bar.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="projects/tunispos/epicerie-arabe.png" width="1366" height="768" alt="Caisse épicerie TunisPOS affichée en arabe" loading="lazy" />
+            <figcaption><b>Interface en arabe</b> : même caisse, mise en page de droite à gauche.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="projects/tunispos/cafe-caisse.png" width="1366" height="768" alt="Caisse café TunisPOS avec prix en TND" loading="lazy" />
+            <figcaption><b>Caisse café</b> : grands boutons tactiles, prix en TND à trois décimales.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="projects/tunispos/imprimantes.png" width="1366" height="900" alt="Réglage des imprimantes de tickets dans TunisPOS" loading="lazy" />
+            <figcaption><b>Imprimantes</b> : chaque ticket part vers la bonne imprimante, cuisine ou bar.</figcaption>
+          </figure>
+        </div>
+
+        <div class="section-head reveal" style="margin:0.6rem 0 0;">
+          <h3>Les compétences mobilisées</h3>
+        </div>
+        <div class="tpos-skills">
+          <div class="tpos-panel reveal">
+            <h3>Back-end</h3>
+            <div class="pt-stack"><span class="chip">PHP 8.4</span><span class="chip">Laravel 12</span><span class="chip">SQL</span><span class="chip">Modules</span></div>
+            <p>Logique de caisse, calculs en millimes, rôles et permissions, journal d'audit, import de catalogues et sauvegardes planifiées.</p>
+          </div>
+          <div class="tpos-panel reveal">
+            <h3>Front-end</h3>
+            <div class="pt-stack"><span class="chip">Vue 3</span><span class="chip">TypeScript</span><span class="chip">Tailwind CSS v4</span><span class="chip">Vite</span></div>
+            <p>Écrans tactiles pensés pour le comptoir, traduction FR/AR/EN et mise en page RTL pour l'arabe.</p>
+          </div>
+          <div class="tpos-panel reveal">
+            <h3>Matériel et poste de travail</h3>
+            <div class="pt-stack"><span class="chip">Installateur Windows</span><span class="chip">Imprimantes 80 mm</span><span class="chip">Lecteur code-barres</span><span class="chip">Hors ligne</span></div>
+            <p>Installateur .exe autonome, tickets thermiques, tiroir-caisse et lecteur de codes-barres : le logiciel est livré avec le matériel.</p>
+          </div>
+          <div class="tpos-panel reveal">
+            <h3>Qualité</h3>
+            <div class="pt-stack"><span class="chip">Playwright</span><span class="chip">PHPUnit</span><span class="chip">Tests de bout en bout</span></div>
+            <p>Tests automatisés des parcours de vente, d'impression et d'import avant chaque version de l'installateur.</p>
+          </div>
+          <div class="tpos-panel reveal">
+            <h3>Site de vente et SEO</h3>
+            <div class="pt-stack"><span class="chip">HTML/CSS</span><span class="chip">Vercel</span><span class="chip">SEO local</span><span class="chip">Version arabe</span></div>
+            <p>Site vitrine avec une page par métier, une version arabe, une démo interactive et une grille de tarifs claire.</p>
+          </div>
+          <div class="tpos-panel reveal">
+            <h3>Produit et business</h3>
+            <div class="pt-stack"><span class="chip">Tarification</span><span class="chip">Développement assisté par IA</span><span class="chip">Support client</span></div>
+            <p>Licence à vie par métier, contrat de support annuel et offre matériel : pensé comme un produit à vendre, pas comme un exercice.</p>
+          </div>
+        </div>
+
+        <div class="tpos-links reveal">
+          <a class="btn btn-primary" href="https://tunispos.vercel.app" target="_blank" rel="noopener">Visiter le site TunisPOS</a>
+          <a class="btn btn-ghost" href="https://tunispos.vercel.app/logiciel-caisse-cafe/" target="_blank" rel="noopener">Caisse café</a>
+          <a class="btn btn-ghost" href="https://tunispos.vercel.app/logiciel-caisse-restaurant/" target="_blank" rel="noopener">Caisse restaurant</a>
+          <a class="btn btn-ghost" href="https://tunispos.vercel.app/logiciel-caisse-epicerie/" target="_blank" rel="noopener">Caisse épicerie</a>
+          <a class="btn btn-ghost" href="https://tunispos.vercel.app/ar/" target="_blank" rel="noopener" lang="ar" dir="rtl">النسخة العربية</a>
+        </div>
       </div>
     </section>
 
